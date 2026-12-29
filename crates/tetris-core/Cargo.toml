@@ -1,0 +1,8 @@
+[package]
+name = "tetris-core"
+version = "0.1.0"
+edition = "2021"
+description = "Rule engine for the rustris Tetris clone: board, pieces, scoring, 7-bag."
+
+[dependencies]
+rand = "0.8"
